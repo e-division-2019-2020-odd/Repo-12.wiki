@@ -1,0 +1,2 @@
+Problem Defination:-
+Designing a loading and unloading machine which could grab loads and carry it to the desired location as instructed to it. The machine should be automatic in sensing if the truck is parked for loading or unloading purpose se it would configure it for the purpose. As it will be used in a warehouse for the loading and unloading purpose it is supposed to be strong and sturby
