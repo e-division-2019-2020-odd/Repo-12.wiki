@@ -3,7 +3,7 @@ Designing a loading and unloading machine which could grab loads and carry it to
 
 # Inputs and Outputs:-
 |Input|Output|
-|--|--|--|
+|--|--|
 |Electrical energy|Mechanical Energy|
 |Goods/Loads|Picked and placed|
 |Input for motion|Movement of machine|
